@@ -1,0 +1,32 @@
+/* カウンター全体のスタイル */
+.counter-container {
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 1.2rem; /* フォントサイズを少し大きく */
+}
+
+/* ボタンのスタイル */
+.counter-button {
+    background-color: #4a90e2; /* 明るい青 */
+    color: white; /* 文字色を白 */
+    border: none;
+    padding: 10px 15px; /* パディング */
+    border-radius: 5px; /* 角を丸く */
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* ホバー時の滑らかな変化のため */
+    margin-top: 10px;
+}
+
+/* ホバー時のスタイル */
+.counter-button:hover {
+    background-color: #357ac8; /* 濃い青 */
+}
+
+.button-black {
+    background-color: gray;
+}
+
+.button-black:hover {
+    background-color: black;
+}
